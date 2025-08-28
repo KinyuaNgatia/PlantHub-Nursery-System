@@ -100,8 +100,8 @@ npm run build
 
 ## 🙏 Acknowledgments
 
-- Built with [Rocket.new](https://rocket.new)
+- Built with AI
 - Powered by React and Vite
 - Styled with Tailwind CSS
 
-Built with ❤️ on Rocket.new
+Built with ❤️ by [Kinyua Ngatia](https://kinyuaportfolio.vercel.app/)
