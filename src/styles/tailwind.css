@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #FAFBFA; /* off-white with green undertones */
+    --color-foreground: #1A1D1A; /* near-black with green undertones */
+    --color-border: #E5E9E5; /* muted secondary for borders */
+    --color-input: #F5F7F5; /* light neutral surface */
+    --color-ring: #2D5A27; /* deep forest green */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #1A1D1A; /* near-black with green undertones */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #1A1D1A; /* near-black with green undertones */
+    --color-muted: #F5F7F5; /* light neutral surface */
+    --color-muted-foreground: #5A6B5A; /* muted green-gray */
+    
+    /* Brand Colors */
+    --color-primary: #2D5A27; /* deep forest green */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #7B9A6B; /* sage green */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    --color-accent: #D4A574; /* warm earth tone */
+    --color-accent-foreground: #1A1D1A; /* near-black with green undertones */
+    
+    /* Status Colors */
+    --color-success: #4A7C59; /* vibrant green */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #B8860B; /* golden amber */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #A0522D; /* earthy red-brown */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #A0522D; /* earthy red-brown */
+    --color-destructive-foreground: #FFFFFF; /* white */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-caption {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
